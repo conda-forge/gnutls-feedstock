@@ -51,13 +51,6 @@ Current build status
                   <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/gnutls-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_" alt="variant">
                 </a>
               </td>
-            </tr><tr>
-              <td>osx_arm64</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=5580&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/gnutls-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_" alt="variant">
-                </a>
-              </td>
             </tr>
           </tbody>
         </table>
@@ -235,7 +228,4 @@ Feedstock Maintainers
 * [@scopatz](https://github.com/scopatz/)
 * [@sdvillal](https://github.com/sdvillal/)
 * [@traversaro](https://github.com/traversaro/)
-
-
-<!-- dummy commit to enable rerendering -->
 
